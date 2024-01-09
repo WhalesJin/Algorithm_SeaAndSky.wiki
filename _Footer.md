@@ -2,4 +2,8 @@
 |개념|문제|<img src="https://github.com/WhalesJin/Algorithm_SeaAndSky/assets/124643545/465edd0c-8695-4d2c-b37e-0d1b1169c7dc" width="30">|<img src="https://github.com/WhalesJin/Algorithm_SeaAndSky/assets/124643545/0425bfd7-c090-4369-8690-714616c196c2" width="30">|
 |:---:|:---:|:---:|:---:|
 |배열|[백준 11328 Strfry](https://www.acmicpc.net/problem/11328)|✅|✅|
-|배열|[백준 1919 애너그램 만들기](https://www.acmicpc.net/problem/1919)|❌|✅|
+||[백준 1919 애너그램 만들기](https://www.acmicpc.net/problem/1919)|❌|✅|
+|스택|[백준 9012 괄호](https://www.acmicpc.net/problem/9012)|||
+||[백준 2504 괄호의 값](https://www.acmicpc.net/problem/2504)|||
+|큐|[백준 10845 큐](https://www.acmicpc.net/problem/10845)|||
+||[프로그래머스 42587 프로세스](https://school.programmers.co.kr/learn/courses/30/lessons/42587)|||
