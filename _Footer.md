@@ -11,3 +11,5 @@
 ||[프로그래머스 11003 최솟값 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/11003)|❌|❌|
 |연결리스트|[백준 1406 에디터](https://www.acmicpc.net/problem/1406)|✅|✅|
 ||[백준 5397 키로거](https://www.acmicpc.net/problem/5397)|✅|✅|
+|DP|[백준 1932 정수 삼각형](https://www.acmicpc.net/problem/1932)|✅|✅|
+||[백준 9251 LCS](https://www.acmicpc.net/problem/9251)|✅|❌|
