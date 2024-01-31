@@ -13,3 +13,5 @@
 ||[백준 5397 키로거](https://www.acmicpc.net/problem/5397)|✅|✅|
 |DP|[백준 1932 정수 삼각형](https://www.acmicpc.net/problem/1932)|✅|✅|
 ||[백준 9251 LCS](https://www.acmicpc.net/problem/9251)|✅|❌|
+|트리|[백준 11725 트리의 부모 찾기](https://www.acmicpc.net/problem/11725)|✅|✅|
+||[백준 1167 트리의 지름](https://www.acmicpc.net/problem/1167)|❌|❌|
