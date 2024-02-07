@@ -15,3 +15,4 @@
 ||[백준 9251 LCS](https://www.acmicpc.net/problem/9251)|✅|❌|
 |트리|[백준 11725 트리의 부모 찾기](https://www.acmicpc.net/problem/11725)|✅|✅|
 ||[백준 1167 트리의 지름](https://www.acmicpc.net/problem/1167)|❌|❌|
+||[백준 15681 트리와 쿼리](https://www.acmicpc.net/problem/15681)|✅|✅|
