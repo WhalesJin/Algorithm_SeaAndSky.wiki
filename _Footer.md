@@ -17,4 +17,4 @@
 ||[백준 1167 트리의 지름](https://www.acmicpc.net/problem/1167)|❌|❌|
 ||[백준 15681 트리와 쿼리](https://www.acmicpc.net/problem/15681)|✅|✅|
 |우선순위큐, 힙|[백준 1927 최소힙](https://www.acmicpc.net/problem/1927)|✅|❌|
-||[백준 13975 트리의 지름](https://www.acmicpc.net/problem/13975)|✅|❌|
+||[백준 13975 파일 합치기 3](https://www.acmicpc.net/problem/13975)|✅|❌|
