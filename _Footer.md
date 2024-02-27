@@ -2,20 +2,20 @@
 |개념|문제|<img src="https://github.com/WhalesJin/Algorithm_SeaAndSky/assets/124643545/465edd0c-8695-4d2c-b37e-0d1b1169c7dc" width="30">|<img src="https://github.com/WhalesJin/Algorithm_SeaAndSky/assets/124643545/0425bfd7-c090-4369-8690-714616c196c2" width="30">|
 |:---:|:---:|:---:|:---:|
 |배열|[백준 11328 Strfry](https://www.acmicpc.net/problem/11328)|✅|✅|
-||[백준 1919 애너그램 만들기](https://www.acmicpc.net/problem/1919)|❌|✅|
+||[백준 1919 애너그램 만들기](https://www.acmicpc.net/problem/1919)|❌ -> ✅|✅|
 |스택|[백준 9012 괄호](https://www.acmicpc.net/problem/9012)|✅|✅|
 ||[백준 2504 괄호의 값](https://www.acmicpc.net/problem/2504)|✅|✅|
 |큐|[백준 10845 큐](https://www.acmicpc.net/problem/10845)|✅|✅|
 ||[프로그래머스 42587 프로세스](https://school.programmers.co.kr/learn/courses/30/lessons/42587)|✅|✅|
 |덱|[백준 1021 회전하는 큐](https://www.acmicpc.net/problem/1021)|✅|✅|
-||[프로그래머스 11003 최솟값 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/11003)|❌|❌|
+||[프로그래머스 11003 최솟값 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/11003)|❌ -> ✅|❌ -> ✅|
 |연결리스트|[백준 1406 에디터](https://www.acmicpc.net/problem/1406)|✅|✅|
 ||[백준 5397 키로거](https://www.acmicpc.net/problem/5397)|✅|✅|
 |DP|[백준 1932 정수 삼각형](https://www.acmicpc.net/problem/1932)|✅|✅|
-||[백준 9251 LCS](https://www.acmicpc.net/problem/9251)|✅|❌|
+||[백준 9251 LCS](https://www.acmicpc.net/problem/9251)|✅|❌ -> ✅|
 |트리|[백준 11725 트리의 부모 찾기](https://www.acmicpc.net/problem/11725)|✅|✅|
-||[백준 1167 트리의 지름](https://www.acmicpc.net/problem/1167)|❌|❌|
+||[백준 1167 트리의 지름](https://www.acmicpc.net/problem/1167)|❌ -> ✅|❌ -> ✅|
 ||[백준 15681 트리와 쿼리](https://www.acmicpc.net/problem/15681)|✅|✅|
-|우선순위큐, 힙|[백준 1927 최소힙](https://www.acmicpc.net/problem/1927)|✅|❌|
-||[백준 13975 파일 합치기 3](https://www.acmicpc.net/problem/13975)|✅|❌|
+|우선순위큐, 힙|[백준 1927 최소힙](https://www.acmicpc.net/problem/1927)|✅|❌ -> ✅|
+||[백준 13975 파일 합치기 3](https://www.acmicpc.net/problem/13975)|✅|❌ -> ✅|
 ||[백준 1781 컵라면](https://www.acmicpc.net/problem/1781)|❌|❌|
