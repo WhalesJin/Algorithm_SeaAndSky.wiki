@@ -22,4 +22,4 @@
 |정렬|[백준 1431 시리얼번호](https://www.acmicpc.net/problem/1431)|✅|✅|
 ||[백준 11652 카드](https://www.acmicpc.net/problem/11652)|✅|✅|
 |이진탐색|[백준 1654 랜선 자르기](https://www.acmicpc.net/problem/1654)|✅|✅|
-||[백준 14921 용액 합성하기](https://www.acmicpc.net/problem/14921)|✅||
+||[백준 14921 용액 합성하기](https://www.acmicpc.net/problem/14921)|✅|❌ -> ✅|
