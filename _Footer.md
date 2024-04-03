@@ -25,4 +25,4 @@
 ||[백준 14921 용액 합성하기](https://www.acmicpc.net/problem/14921)|✅|❌ -> ✅|
 ||[백준 16401 과자 나눠주기](https://www.acmicpc.net/problem/16401)|✅|✅|
 ||[백준 2143 두 배열의 합](https://www.acmicpc.net/problem/2143)|❌|✅|
-||[백준 18870 좌표 압축](https://www.acmicpc.net/problem/18870)|✅|❌|
+||[백준 18870 좌표 압축](https://www.acmicpc.net/problem/18870)|✅|❌ -> ✅|
