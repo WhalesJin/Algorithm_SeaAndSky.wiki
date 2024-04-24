@@ -18,18 +18,21 @@
 ||[백준 15681 트리와 쿼리](https://www.acmicpc.net/problem/15681)|✅|✅|
 |우선순위큐, 힙|[백준 1927 최소힙](https://www.acmicpc.net/problem/1927)|✅|❌ -> ✅|
 ||[백준 13975 파일 합치기 3](https://www.acmicpc.net/problem/13975)|✅|❌ -> ✅|
-||[백준 1781 컵라면](https://www.acmicpc.net/problem/1781)|❌|❌ -> ✅|
+||[백준 1781 컵라면](https://www.acmicpc.net/problem/1781)|❌ -> ✅|❌ -> ✅|
 |정렬|[백준 1431 시리얼번호](https://www.acmicpc.net/problem/1431)|✅|✅|
 ||[백준 11652 카드](https://www.acmicpc.net/problem/11652)|✅|✅|
 |이진탐색|[백준 1654 랜선 자르기](https://www.acmicpc.net/problem/1654)|✅|✅|
 ||[백준 14921 용액 합성하기](https://www.acmicpc.net/problem/14921)|✅|❌ -> ✅|
 ||[백준 16401 과자 나눠주기](https://www.acmicpc.net/problem/16401)|✅|✅|
-||[백준 2143 두 배열의 합](https://www.acmicpc.net/problem/2143)|❌|✅|
+||[백준 2143 두 배열의 합](https://www.acmicpc.net/problem/2143)|❌ -> ✅|✅|
 ||[백준 18870 좌표 압축](https://www.acmicpc.net/problem/18870)|✅|❌ -> ✅|
 |그래프|[백준 11403 경로찾기](https://www.acmicpc.net/problem/11403)|✅|✅|
 ||[백준 6118 숨바꼭질](https://www.acmicpc.net/problem/6118)|❌ -> ✅|❌ -> ✅|
 ||[백준 5567 결혼식](https://www.acmicpc.net/problem/5567)|✅|✅|
 ||[백준 2606 바이러스](https://www.acmicpc.net/problem/2606)|✅|✅|
+||[백준 1043 거짓말](https://www.acmicpc.net/problem/1043)|✅|❌|
 |DFS&BFS|[백준 2178 미로탐색](https://www.acmicpc.net/problem/2178)|✅|✅|
 ||[백준 2583 영역 구하기](https://www.acmicpc.net/problem/2583)|✅|✅|
-||[백준 2573 빙하](https://www.acmicpc.net/problem/5567)|❌|❌|
+||[백준 2573 빙하](https://www.acmicpc.net/problem/5567)|❌ -> ✅|❌ -> ✅|
+||[백준 1012 유기농 배추](https://www.acmicpc.net/problem/1012)|✅|✅|
+||[백준 7562 나이트의 이동](https://www.acmicpc.net/problem/7562)|✅|✅|
