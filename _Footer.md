@@ -30,9 +30,12 @@
 ||[백준 6118 숨바꼭질](https://www.acmicpc.net/problem/6118)|❌ -> ✅|❌ -> ✅|
 ||[백준 5567 결혼식](https://www.acmicpc.net/problem/5567)|✅|✅|
 ||[백준 2606 바이러스](https://www.acmicpc.net/problem/2606)|✅|✅|
-||[백준 1043 거짓말](https://www.acmicpc.net/problem/1043)|✅|❌|
+||[백준 1043 거짓말](https://www.acmicpc.net/problem/1043)|✅|❌ -> ✅|
+||[백준 2660 회장뽑기](https://www.acmicpc.net/problem/1043)|❌|✅|
 |DFS&BFS|[백준 2178 미로탐색](https://www.acmicpc.net/problem/2178)|✅|✅|
 ||[백준 2583 영역 구하기](https://www.acmicpc.net/problem/2583)|✅|✅|
 ||[백준 2573 빙하](https://www.acmicpc.net/problem/5567)|❌ -> ✅|❌ -> ✅|
 ||[백준 1012 유기농 배추](https://www.acmicpc.net/problem/1012)|✅|✅|
 ||[백준 7562 나이트의 이동](https://www.acmicpc.net/problem/7562)|✅|✅|
+|다익스트라(최단경로)|[백준 1916 최소비용 구하기](https://www.acmicpc.net/problem/1916)|❌|✅|
+||[백준 1238 파티](https://www.acmicpc.net/problem/1238)|✅|✅|
