@@ -39,3 +39,6 @@
 ||[백준 7562 나이트의 이동](https://www.acmicpc.net/problem/7562)|✅|✅|
 |다익스트라(최단경로)|[백준 1916 최소비용 구하기](https://www.acmicpc.net/problem/1916)|❌|✅|
 ||[백준 1238 파티](https://www.acmicpc.net/problem/1238)|✅|✅|
+||[백준 1261 알고스팟](https://www.acmicpc.net/problem/1261)|✅|✅|
+||[백준 4485 녹색 옷 입은 애가 젤다지?](https://www.acmicpc.net/problem/4485)|✅|✅|
+||[백준 14497 주난의 난](https://www.acmicpc.net/problem/14497)|❌|✅|
