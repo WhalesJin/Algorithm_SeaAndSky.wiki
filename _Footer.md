@@ -31,7 +31,7 @@
 ||[백준 5567 결혼식](https://www.acmicpc.net/problem/5567)|✅|✅|
 ||[백준 2606 바이러스](https://www.acmicpc.net/problem/2606)|✅|✅|
 ||[백준 1043 거짓말](https://www.acmicpc.net/problem/1043)|✅|❌ -> ✅|
-||[백준 2660 회장뽑기](https://www.acmicpc.net/problem/1043)|❌|✅|
+||[백준 2660 회장뽑기](https://www.acmicpc.net/problem/1043)|❌ -> ✅|✅|
 |DFS&BFS|[백준 2178 미로탐색](https://www.acmicpc.net/problem/2178)|✅|✅|
 ||[백준 2583 영역 구하기](https://www.acmicpc.net/problem/2583)|✅|✅|
 ||[백준 2573 빙하](https://www.acmicpc.net/problem/5567)|❌ -> ✅|❌ -> ✅|
@@ -44,3 +44,5 @@
 ||[백준 14497 주난의 난](https://www.acmicpc.net/problem/14497)|❌ -> ✅|✅|
 |구현|[백준 1138 한 줄로 서기](https://www.acmicpc.net/problem/1138)|✅|✅|
 ||[백준 18111 마인크래프트](https://www.acmicpc.net/problem/18111)|✅|✅|
+||[백준 14499 주사위굴리기](https://www.acmicpc.net/problem/14499)|✅|✅|
+||[백준 11559 뿌요뿌요](https://www.acmicpc.net/problem/11559)|✅|✅|
