@@ -46,5 +46,6 @@
 ||[백준 18111 마인크래프트](https://www.acmicpc.net/problem/18111)|✅|✅|
 ||[백준 14499 주사위굴리기](https://www.acmicpc.net/problem/14499)|✅|✅|
 ||[백준 11559 뿌요뿌요](https://www.acmicpc.net/problem/11559)|✅|✅|
+||[백준 19640 화장실의 규칙](https://www.acmicpc.net/problem/19640)|❌|❌|
 ||[백준 2607 비슷한 단어](https://www.acmicpc.net/problem/2607)|✅|✅|
 ||[백준 1817 짐 챙기는 숌](https://www.acmicpc.net/problem/1817)|✅|✅|
