@@ -49,3 +49,7 @@
 ||[백준 19640 화장실의 규칙](https://www.acmicpc.net/problem/19640)|❌|❌|
 ||[백준 2607 비슷한 단어](https://www.acmicpc.net/problem/2607)|✅|✅|
 ||[백준 1817 짐 챙기는 숌](https://www.acmicpc.net/problem/1817)|✅|✅|
+|그리디|[백준 11501 주식](https://www.acmicpc.net/problem/11501)|✅|✅|
+||[백준 2847 게임을 만든 동준이](https://www.acmicpc.net/problem/2847)|✅|✅|
+||[백준 2812 크게 만들기](https://www.acmicpc.net/problem/2812)|✅|✅|
+||[백준 1744 수 묶기](https://www.acmicpc.net/problem/1744)|✅|✅|
